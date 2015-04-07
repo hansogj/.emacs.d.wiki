@@ -19,3 +19,6 @@
 
 ## Løsning:
 Du må search+replace alle "yas/" med "yas-" etter en endring i yasnippet.
+
+
+__grep -rl 'yas/' . | xargs sed -i 's/yas\//yas-/g'__
