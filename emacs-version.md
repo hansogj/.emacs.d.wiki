@@ -1,7 +1,3 @@
-[deprecated]$ sudo apt-add-repository ppa:cassou/emacs
-
-
-See https://launchpad.net/~ubuntu-elisp/+archive/ubuntu/ppa
 
 $ sudo add-apt-repository ppa:ubuntu-elisp/ppa
 $ sudo apt-get install emacs24
@@ -14,3 +10,8 @@ https://plus.google.com/108121304096270802989/posts/PtmiTgZkqij
 deb http://emacs.naquadah.org/ stable/ 
 not unstable. See http://emacs.naquadah.org/ 
 libtinfo5 is new in unstable and not yet in testing.﻿"
+
+
+
+[deprecated]$ sudo apt-add-repository ppa:cassou/emacs
+See https://launchpad.net/~ubuntu-elisp/+archive/ubuntu/ppa
